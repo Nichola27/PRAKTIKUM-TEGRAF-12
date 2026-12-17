@@ -1,6 +1,9 @@
 # PRAKTIKUM-TEGRAF-12
 
-Kumpulan implementasi tugas Praktikum Teori Graf.
+## Anggota
+- Gabriel Mesly Managam Siahaan (5025251096)
+- Syabil Zihni (5025251217)
+- Nichola Matthew Hutabarat (5025251231)
 
 ## 1. Largest Monotonically Increasing Subsequence (LMIS)
 
